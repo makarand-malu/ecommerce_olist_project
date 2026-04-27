@@ -3,3 +3,7 @@ venv/
 python_project_aiml_logicmojo/python_project_aiml_logicmojo_dataset/
 *.csv
 *.DS_Store
+*.csv
+*.DS_Store
+__pycache__/
+*.ipynb_checkpoints
